@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment secrets
+.env
+
+# Cloned repos (runtime artifact)
+repos/
+
+# IDE
+.vscode/
+.idea/
+
+# Output / log files
+*.txt
+*.err
+out.txt
+out2.txt
+out3.txt
+out.err
+error_log.txt
+final_run.txt
+final_run2.txt
+output.txt
